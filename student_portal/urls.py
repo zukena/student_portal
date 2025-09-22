@@ -20,5 +20,5 @@ from django.urls import path, include  # ← Add 'include' to the import
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('dashboard.urls')),  # ← Add this new line
+    path('', include('dashboard.urls')),  # This line includes your app URLs
 ]
